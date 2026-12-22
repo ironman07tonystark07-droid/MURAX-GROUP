@@ -1,1 +1,124 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Real Estate Website Concept by MURAX GROUP — illustrative industry website concept."><title>Real Estate Website Concept | MURAX GROUP</title><link rel="stylesheet" href="demo.css"></head><body><header class="demo-nav"><a class="demo-brand" href="../index.html">MURAX <span>GROUP</span></a><a href="../index.html#work">← BACK TO MURAX</a></header><main><section class="demo-hero"><div class="demo-copy"><div class="kicker">FIND A PLACE TO CALL YOUR OWN</div><h1>Spaces that fit<br>your next chapter.</h1><p>A property discovery concept with a calm, premium presentation for residential listings, project highlights and enquiry journeys.</p><a class="demo-button" href="#details">Explore concept ↓</a></div><div class="demo-art" aria-hidden="true">⌂</div></section><section class="demo-section" id="details"><h2>A clearer way to explore property.</h2><p class="demo-lead">This sample layout demonstrates how MURAX GROUP can structure an industry-specific website. All business information must be replaced with verified client details.</p><div class="demo-cards"><article class="demo-card"><b>Residential homes</b><p>Present verified homes with accurate photos, locations and specifications.</p></article><article class="demo-card"><b>Commercial spaces</b><p>Show office and retail opportunities with transparent details.</p></article><article class="demo-card"><b>Project showcases</b><p>Organize verified developments, amenities and progress updates.</p></article></div><div class="demo-cta"><h2>Build a real version for your business</h2><p>We can adapt this concept after confirming your services, brand assets and contact details.</p><a href="mailto:hello@muraxgroup.example?subject=MURAX%20GROUP%20Website%20Enquiry">Prepare an email ↗</a></div><div class="demo-note">DEMO NOTICE: Listings and property details are not included. This concept is not a broker, property marketplace or offer to sell real estate.</div><h2 style="margin-top:35px">Before this concept goes live for a client</h2><ul class="demo-list"><li>Publish only verified listings with owner or agent authorization.</li><li>Show accurate pricing, location, availability and legal disclosures.</li><li>Connect enquiries to a verified agent contact and response process.</li></ul></section></main><footer class="demo-footer">© 2026 MURAX GROUP · Demonstration concept · <a href="../index.html">Return to main website</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MURAX ESTATES — a premium India-focused real estate website concept by MURAX GROUP.">
+  <meta name="theme-color" content="#11110f">
+  <title>MURAX ESTATES | Find a place to belong</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="real-estate.css">
+</head>
+<body>
+  <div class="topline"><span>CURATED HOMES. THOUGHTFUL LIVING.</span><span>INDIA · PROPERTY DISCOVERY CONCEPT</span></div>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="MURAX Estates home"><span class="brand-mark">M</span><span>MURAX <b>ESTATES</b><small>PROPERTY, WITH PERSPECTIVE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#properties">Properties</a><a href="#collections">Collections</a><a href="#journey">Our approach</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">List your property <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> A MORE CONSIDERED WAY TO FIND HOME</p>
+        <h1>Find a place<br>to <em>belong.</em></h1>
+        <p class="hero-copy">Discover thoughtfully selected homes and spaces across India's most sought-after neighbourhoods.</p>
+        <a class="text-link" href="#properties">Explore properties <span>↓</span></a>
+      </div>
+      <div class="hero-stamp"><span>01 / 03</span><b>THE ART OF<br>FINDING HOME</b></div>
+      <div class="hero-bottom"><span>RESIDENTIAL · INVESTMENT · LIFESTYLE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="search-wrap" aria-label="Property search">
+      <div class="search-heading"><span>YOUR NEXT CHAPTER</span><b>Start with what matters.</b></div>
+      <div class="search-panel">
+        <div class="search-tabs" role="group" aria-label="Listing type">
+          <button class="type-tab active" data-type="Buy">Buy</button>
+          <button class="type-tab" data-type="Rent">Rent</button>
+          <button class="type-tab" data-type="Commercial">Commercial</button>
+        </div>
+        <div class="search-fields">
+          <label>LOCATION<select id="locationFilter"><option value="all">All India</option><option>Delhi NCR</option><option>Mumbai</option><option>Bengaluru</option><option>Jaipur</option><option>Dehradun</option></select></label>
+          <label>PROPERTY TYPE<select id="kindFilter"><option value="all">Any property</option><option>Apartment</option><option>Villa</option><option>Independent House</option><option>Commercial</option></select></label>
+          <label>PRICE RANGE<select id="priceFilter"><option value="all">Any budget</option><option value="under1">Under ₹1 Cr</option><option value="1to3">₹1–3 Cr</option><option value="above3">Above ₹3 Cr</option></select></label>
+          <button class="search-button" id="searchButton">Find properties <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section properties-section" id="properties">
+      <div class="section-head reveal"><div><p class="eyebrow dark">THE PROPERTY EDIT</p><h2>Spaces worth<br><em>coming home to.</em></h2></div><p class="section-intro">A considered selection of residential and investment spaces. Explore the sample listings below and imagine what your next chapter could look like.</p></div>
+      <div class="property-toolbar"><span id="resultCount">06 CURATED LISTINGS</span><div class="sort-wrap"><label for="sortSelect">SORT BY</label><select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div></div>
+      <div class="property-grid" id="propertyGrid">
+        <article class="property-card reveal" data-type="Buy" data-city="Delhi NCR" data-kind="Apartment" data-price="18500000">
+          <button class="property-image" data-property="0" aria-label="View details for The Arbour Residence"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Contemporary luxury residence with landscaped garden"><span class="image-tag">FEATURED</span><span class="image-arrow">↗</span></button>
+          <div class="property-info"><div class="property-meta"><span>DELHI NCR · GURUGRAM</span><span>01 / 06</span></div><h3>The Arbour Residence</h3><p>3 BHK Apartment · 1,850 sq.ft.</p><div class="property-bottom"><strong>₹1.85 Cr <small>Indicative</small></strong><button data-property="0" class="details-link">View details ↗</button></div></div>
+        </article>
+        <article class="property-card reveal" data-type="Buy" data-city="Mumbai" data-kind="Apartment" data-price="32500000">
+          <button class="property-image" data-property="1" aria-label="View details for Sea Line House"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Elegant modern apartment interior"><span class="image-tag">CITY LIVING</span><span class="image-arrow">↗</span></button>
+          <div class="property-info"><div class="property-meta"><span>MUMBAI · WORLI</span><span>02 / 06</span></div><h3>Sea Line House</h3><p>3 BHK Apartment · 2,100 sq.ft.</p><div class="property-bottom"><strong>₹3.25 Cr <small>Indicative</small></strong><button data-property="1" class="details-link">View details ↗</button></div></div>
+        </article>
+        <article class="property-card reveal" data-type="Buy" data-city="Bengaluru" data-kind="Villa" data-price="27500000">
+          <button class="property-image" data-property="2" aria-label="View details for The Courtyard Villa"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=85" alt="Modern villa with garden and pool"><span class="image-tag">VILLA COLLECTION</span><span class="image-arrow">↗</span></button>
+          <div class="property-info"><div class="property-meta"><span>BENGALURU · WHITEFIELD</span><span>03 / 06</span></div><h3>The Courtyard Villa</h3><p>4 BHK Villa · 3,200 sq.ft.</p><div class="property-bottom"><strong>₹2.75 Cr <small>Indicative</small></strong><button data-property="2" class="details-link">View details ↗</button></div></div>
+        </article>
+        <article class="property-card reveal" data-type="Rent" data-city="Jaipur" data-kind="Independent House" data-price="65000">
+          <button class="property-image" data-property="3" aria-label="View details for Gulmohar House"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Warm modern home with natural materials"><span class="image-tag">FOR RENT</span><span class="image-arrow">↗</span></button>
+          <div class="property-info"><div class="property-meta"><span>JAIPUR · CIVIL LINES</span><span>04 / 06</span></div><h3>Gulmohar House</h3><p>3 BHK Independent House · 2,000 sq.ft.</p><div class="property-bottom"><strong>₹65,000 <small>/ month</small></strong><button data-property="3" class="details-link">View details ↗</button></div></div>
+        </article>
+        <article class="property-card reveal" data-type="Rent" data-city="Dehradun" data-kind="Apartment" data-price="38000">
+          <button class="property-image" data-property="4" aria-label="View details for Valley View Apartment"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Bright apartment living room with large windows"><span class="image-tag">FOR RENT</span><span class="image-arrow">↗</span></button>
+          <div class="property-info"><div class="property-meta"><span>DEHRADUN · RAJPUR ROAD</span><span>05 / 06</span></div><h3>Valley View Apartment</h3><p>2 BHK Apartment · 1,250 sq.ft.</p><div class="property-bottom"><strong>₹38,000 <small>/ month</small></strong><button data-property="4" class="details-link">View details ↗</button></div></div>
+        </article>
+        <article class="property-card reveal" data-type="Commercial" data-city="Delhi NCR" data-kind="Commercial" data-price="95000000">
+          <button class="property-image" data-property="5" aria-label="View details for Meridian Workspaces"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Modern commercial office workspace"><span class="image-tag">COMMERCIAL</span><span class="image-arrow">↗</span></button>
+          <div class="property-info"><div class="property-meta"><span>DELHI NCR · NOIDA</span><span>06 / 06</span></div><h3>Meridian Workspaces</h3><p>Office Space · 5,000 sq.ft.</p><div class="property-bottom"><strong>₹9.5 Cr <small>Indicative</small></strong><button data-property="5" class="details-link">View details ↗</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No sample properties match these filters. Try a different selection.</p>
+      <p class="demo-disclaimer">DEMO CONTENT: All property names, prices, specifications and availability shown here are illustrative examples, not verified listings or offers for sale or rent.</p>
+    </section>
+
+    <section class="collections" id="collections">
+      <div class="collection-image"></div><div class="collection-copy reveal"><p class="eyebrow">A DIFFERENT WAY TO LOOK</p><h2>Not just square feet.<br><em>A feeling of home.</em></h2><p>From city apartments to quiet garden homes, every space tells a different story. We help shape the digital experience that makes those stories easier to explore.</p><a href="#contact" class="outline-link">Explore your possibilities <span>↗</span></a></div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-head reveal"><div><p class="eyebrow dark">THE MURAX APPROACH</p><h2>Clarity at every<br><em>step of the journey.</em></h2></div><p class="section-intro">A thoughtful property experience should feel considered from the first search to the first conversation.</p></div>
+      <div class="journey-grid">
+        <article class="journey-card reveal"><span>01</span><h3>Discover</h3><p>Explore curated property categories, locations and useful details in one clear experience.</p></article>
+        <article class="journey-card reveal"><span>02</span><h3>Understand</h3><p>Compare layouts, specifications and neighbourhood context before taking the next step.</p></article>
+        <article class="journey-card reveal"><span>03</span><h3>Connect</h3><p>Make an informed enquiry with the right questions and verified property representatives.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy reveal"><p class="eyebrow">YOUR NEXT MOVE STARTS HERE</p><h2>Let's find your<br><em>next address.</em></h2><p>Looking to buy, rent, sell or build a property website? Tell us what you're looking for.</p><div class="contact-note">MURAX ESTATES IS A WEBSITE DEMONSTRATION BY MURAX GROUP.</div></div>
+      <form class="contact-form reveal" id="enquiryForm">
+        <label>YOUR NAME<input type="text" id="name" placeholder="Enter your name" required></label>
+        <label>EMAIL OR PHONE<input type="text" id="contactValue" placeholder="How can we reach you?" required></label>
+        <label>WHAT ARE YOU LOOKING FOR?<select id="interest"><option>Buy a property</option><option>Rent a property</option><option>List a property</option><option>Build a real estate website</option></select></label>
+        <label>YOUR MESSAGE<textarea id="message" rows="3" placeholder="Share a few details..."></textarea></label>
+        <button class="submit-button" type="submit">Send enquiry <span>↗</span></button>
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        <small>This demo form does not send or store information.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="../index.html"><span class="brand-mark">M</span><span>MURAX <b>ESTATES</b><small>PROPERTY, WITH PERSPECTIVE</small></span></a><p>Thoughtful digital experiences for property brands.</p><div><a href="../index.html">MURAX GROUP</a><span>© 2026 MURAX GROUP</span></div></footer>
+
+  <div class="modal" id="propertyModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" data-close aria-label="Close details">×</button><img id="modalImage" src="" alt=""><div class="modal-content"><p class="eyebrow dark" id="modalLocation"></p><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><strong id="modalPrice"></strong><p class="modal-warning">Illustrative sample listing only. Verify all details independently before any real-world transaction.</p><a class="submit-button modal-enquire" href="#contact" id="modalEnquire">Enquire about this property ↗</a></div></div>
+  </div>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="real-estate.js"></script>
+</body>
+</html>
