@@ -25,3 +25,17 @@ IMPORTANT BEFORE PUBLIC LAUNCH
 
 DEPLOYMENT
 Upload the contents of this folder to the root of a separate GitHub repository for MURAX GROUP. Keep the demos folder and its three HTML files together. Enable GitHub Pages from the main branch/root.
+
+
+MURAX GROUP CONTACT (confirm email spelling before publishing):
+Email: muraxgroup@gmail.com
+WhatsApp: +91 8858646155
+Instagram: @murax.group
+
+REAL ESTATE DEMO BRAND: Aarohan Realty
+Portfolio slider thumbnails are sample images. Replace each image src in index.html with your own project screenshot when ready.
+
+
+SIXTH PORTFOLIO CONCEPT
+Northstar Academy — responsive coaching / education website demo at demos/coaching-institute.html.
+This is an illustrative fictional concept; replace course details and contact information before real client use.

@@ -1,4 +1,4 @@
-// MURAX ESTATES — page interactions
+// AAROHAN REALTY — page interactions
 const listings = [
   {name:"The Arbour Residence",city:"DELHI NCR · GURUGRAM",price:"₹1.85 Cr",description:"A calm, contemporary apartment concept with generous living spaces and landscaped surroundings.",specs:["3 BHK","1,850 sq.ft.","Apartment","For sale"],image:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"},
   {name:"Sea Line House",city:"MUMBAI · WORLI",price:"₹3.25 Cr",description:"A refined city residence concept designed around light, open-plan living and an urban outlook.",specs:["3 BHK","2,100 sq.ft.","Apartment","For sale"],image:"https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85"},

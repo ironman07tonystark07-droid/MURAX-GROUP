@@ -1,0 +1,12 @@
+MURAX GROUP — PHASE 1 FIX PACKAGE
+
+Upload the CONTENTS of this ZIP to the root of the existing MURAX-GROUP GitHub repository (same level as index.html). Do not upload the ZIP itself and do not create an extra nested folder.
+
+Included fixes:
+- Six portfolio cards retained.
+- ZESTA card explicitly points to its independent GitHub Pages URL.
+- Northstar slider uses a bundled local image: assets/northstar-academy-slider.png.
+- Professional category/status labels added to all six cards.
+- script.js is now loaded by index.html for the slider and mobile navigation.
+
+After upload, check GitHub Actions / Pages deployment, then hard-refresh the live site with Ctrl+Shift+R.
